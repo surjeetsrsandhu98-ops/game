@@ -1,0 +1,15 @@
+{
+  "name": "sanp-sidi",
+  "version": "1.0.0",
+  "description": "Rahasyamayi Sanp Sidi",
+  "author": "Game Maker",
+  "main": "main.js",
+  "dependencies": { "@capacitor/android": "6.2.0", "@capacitor/core": "6.2.0" },
+  "devDependencies": { "@capacitor/cli": "6.2.0", "electron": "33.2.1", "electron-builder": "25.1.8" },
+  "build": {
+    "appId": "com.sanpsidi.game",
+    "productName": "SanpSidi",
+    "files": ["main.js", "www/**/*"],
+    "win": { "target": "portable" }
+  }
+}
